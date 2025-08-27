@@ -1,0 +1,38 @@
+.container {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+}
+#menu-icon {
+  font-size: 40px;
+}
+.navbar {
+  display: none;
+}
+.logo {
+  grid-column: 2 / 4;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+.auth {
+  grid-column: 4 / 6;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+}
+.login {
+  background-color: white;
+  border: none;
+  color: orangered;
+  font-weight: 700;
+}
+
+.signup {
+  padding: 15px 15px;
+  background-color: orangered;
+  font-weight: 600;
+  color: white;
+  border: none;
+  border-radius: 0.2rem;
+}
